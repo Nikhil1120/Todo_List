@@ -1,0 +1,77 @@
+body {
+  background-image: url('https://us.123rf.com/450wm/tonktiti/tonktiti2006/tonktiti200600141/150339838-notebook-and-pencil-with-to-do-list-words-on-pastel-color-background.jpg?ver=6');
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+#main-div {
+  background-color: #ffe5cf;
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  margin-top: 40px;
+  margin-left: 50px;
+  border-radius: 20px;
+}
+
+h1 {
+  margin-left: 35px;
+}
+
+#input {
+  margin-left: 130px;
+  margin-top: 150px;
+  width: 400px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+  border-width: 10px;
+  cursor: pointer;
+}
+
+#output {
+  background-color: #81dae3;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+ text-align: center;
+}
+
+#output2 {
+  background-color: #6a9c89;
+  border-radius: 20px;
+  border-style: 20px;
+  border: shadow 30px;
+  width: 400px;
+  margin-left: 45px;
+}
+
+.todo,
+#todo,
+h2 {
+  text-align: center;
+}
+
+.todo,
+button {
+  margin: 10px;
+}
+
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
